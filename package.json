@@ -1,0 +1,9 @@
+{
+  "name": "cafe-landing",
+  "private": true,
+  "scripts": {
+    "preview": "node serve.js",
+    "start": "node serve.js",
+    "verify": "node verify-content.js"
+  }
+}
